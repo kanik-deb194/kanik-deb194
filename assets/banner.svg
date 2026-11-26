@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a3320"><animate attributeName="stop-color" values="#2a3320;#455230;#2a3320" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#637545"><animate attributeName="stop-color" values="#637545;#3a4728;#637545" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EBEBD8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#EBEBD8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#EBEBD8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="900" height="280" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="900" height="280" fill="url(#bg)"/>
+    <circle cx="130" cy="60" r="90" fill="#9BA685" opacity="0.18"><animate attributeName="cy" values="60;100;60" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="220" r="120" fill="#EBEBD8" opacity="0.08"><animate attributeName="cy" values="220;170;220" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="40" r="40" fill="#9BA685" opacity="0.2"><animate attributeName="cx" values="560;620;560" dur="6s" repeatCount="indefinite"/></circle>
+    <g font-family="Consolas,'Courier New',monospace" font-size="15" fill="#EBEBD8" opacity="0.55">
+      <text x="70" y="240">&lt;/&gt;<animate attributeName="y" values="240;225;240" dur="4s" repeatCount="indefinite"/></text>
+      <text x="800" y="70">{ }<animate attributeName="y" values="70;85;70" dur="5s" repeatCount="indefinite"/></text>
+      <text x="720" y="250">C++<animate attributeName="y" values="250;236;250" dur="4.5s" repeatCount="indefinite"/></text>
+      <text x="150" y="40">Java<animate attributeName="y" values="40;54;40" dur="5.5s" repeatCount="indefinite"/></text>
+      <text x="840" y="160">SQL<animate attributeName="y" values="160;146;160" dur="6s" repeatCount="indefinite"/></text>
+      <text x="40" y="150">Py<animate attributeName="y" values="150;164;150" dur="4.2s" repeatCount="indefinite"/></text>
+    </g>
+    <text x="450" y="130" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="800" fill="#EBEBD8" letter-spacing="2">Kanik Deb
+      <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+    </text>
+    <text x="450" y="175" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="21" fill="#C9D3B0">CSE Student  •  Full-Stack Developer  •  Teaching Assistant
+      <animate attributeName="opacity" values="0;1" begin="0.8s" dur="1.2s" fill="freeze"/>
+    </text>
+    <rect x="-300" y="0" width="300" height="280" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="-300;1200" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
