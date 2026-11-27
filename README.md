@@ -47,7 +47,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Portfolio Website</h3>
-      Neumorphism portfolio with dark mode, animations and a Supabase contact form.<br/><br/>
+      Portfolio with dark mode, animations and a Supabase contact form.<br/><br/>
       <img src="https://img.shields.io/badge/HTML%2FCSS%2FJS-455230?style=flat-square" /> <img src="https://img.shields.io/badge/Supabase-637545?style=flat-square" />
     </td>
   </tr>
